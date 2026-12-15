@@ -287,3 +287,15 @@ a.more:hover{color:var(--black)}
 .g-item.is-video::after{width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(0,0,0,.6);border:2px solid #fff}
 .g-item.is-video::before{z-index:2;margin:-11px 0 0 -6px;border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent #fff}
 .g-item.is-video:hover::after{background:var(--orange)}
+
+/* ===== Legal pages ===== */
+.legal-hero{background:#111;min-height:38svh}
+.prose{max-width:760px}
+.prose h2{font-size:clamp(1.4rem,3vw,1.8rem);margin:2.2rem 0 .6rem}
+.prose p,.prose li{color:var(--grey);max-width:none}
+.prose ul{padding-left:1.2rem;margin:0 0 1.2em}
+.prose li{margin-bottom:.5em}
+.prose a{font-weight:600}
+.prose .updated{font-size:.95rem;font-weight:600;color:var(--black)}
+.form-note{font-size:.9rem;margin:0}
+.form-note a{font-weight:600}
