@@ -299,3 +299,10 @@ a.more:hover{color:var(--black)}
 .prose .updated{font-size:.95rem;font-weight:600;color:var(--black)}
 .form-note{font-size:.9rem;margin:0}
 .form-note a{font-weight:600}
+
+/* Phones: every photo sits directly above its own heading, with a divider between items */
+@media(max-width:899px){
+  .split{gap:1.25rem}
+  .split>.tall{order:-1;min-height:0;aspect-ratio:4/3}
+  .split+.split{border-top:1px solid #dcdcdc}
+}
