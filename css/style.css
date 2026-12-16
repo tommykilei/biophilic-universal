@@ -306,3 +306,17 @@ a.more:hover{color:var(--black)}
   .split>.tall{order:-1;min-height:0;aspect-ratio:4/3}
   .split+.split{border-top:1px solid #dcdcdc}
 }
+
+/* Photo preview on Car Hire and Stays pages */
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.4rem 1.5rem;margin-bottom:1.5rem}
+.sec-head h2{margin:0}
+.g-mosaic{grid-template-columns:repeat(2,1fr)}
+.g-mosaic .g-item:first-child{grid-column:span 2;aspect-ratio:16/10}
+@media(min-width:700px){
+  .g-mosaic{grid-template-columns:repeat(4,1fr);grid-auto-rows:200px}
+  .g-mosaic .g-item{aspect-ratio:auto}
+  .g-mosaic .g-item:first-child{grid-row:span 2}
+}
+
+/* Mosaic: let the large tile stretch across both rows on wider screens */
+@media(min-width:700px){.g-mosaic .g-item:first-child{aspect-ratio:auto}}

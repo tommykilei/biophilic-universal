@@ -79,6 +79,19 @@
       </div>
     </section>
 
+    <section class="section" id="photos">
+      <div class="wrap">
+        <div class="sec-head"><h2>Car hire in pictures</h2><a class="more" href="gallery.html?filter=cars#photos">See all car hire photos</a></div>
+        <div class="g-grid g-mosaic">
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-12.jpg"><img src="assets/images/gallery-12.jpg" alt="A safari vehicle parked at dusk" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-14.jpg"><img src="assets/images/gallery-14.jpg" alt="White vans parked under a canopy" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-16.jpg"><img src="assets/images/gallery-16.jpg" alt="A white van at a petrol station at night" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-15.jpg"><img src="assets/images/gallery-15.jpg" alt="A safari vehicle on the open grassland" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-9.jpg"><img src="assets/images/gallery-9.jpg" alt="A car at a petrol station at night" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+
     <section class="section wrap">
       <h2>How it works</h2>
       <div class="grid g3 why">
@@ -118,6 +131,17 @@
       </div>
     </section>
   </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="Close photo">&times;</button>
+    <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Previous photo">&#8249;</button>
+    <figure>
+      <img id="lbImg" alt="" hidden>
+      <video id="lbVideo" controls playsinline preload="metadata" hidden></video>
+      <iframe id="lbFrame" title="Video player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen hidden></iframe>
+    </figure>
+    <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Next photo">&#8250;</button>
+  </dialog>
 
   <footer class="footer" id="contact">
     <div class="wrap fgrid">

@@ -68,7 +68,20 @@
       <div class="ph tall reveal" style="--img:url(../assets/images/airbnb-2.jpg)" role="img" aria-label="Guest room with a view in Kenya"></div>
     </section>
 
-    <section class="section alt">
+    <section class="section alt" id="photos">
+      <div class="wrap">
+        <div class="sec-head"><h2>Stays in pictures</h2><a class="more" href="gallery.html?filter=stays#photos">See all stay photos</a></div>
+        <div class="g-grid g-mosaic">
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-6.jpg"><img src="assets/images/gallery-6.jpg" alt="A modern house with a swimming pool" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-5.jpg"><img src="assets/images/gallery-5.jpg" alt="A bright, comfortable bedroom" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-7.jpg"><img src="assets/images/gallery-7.jpg" alt="A kitchen and dining area" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-8.jpg"><img src="assets/images/gallery-8.jpg" alt="A living and dining room" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-type="video" data-cat="stays" data-full="assets/video/clip-1.mp4"><img src="assets/images/clip-1.jpg" alt="Video clip of a stay with a swimming pool" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
       <div class="wrap">
         <h2>How it works</h2>
         <div class="grid g3 why"><div><h3>Tell us your plans</h3><p>Share your dates, group size and the area of Kenya you will be in.</p></div><div><h3>We suggest stays</h3><p>We point you to Airbnb stays that fit your route and travel dates.</p></div><div><h3>Book and travel</h3><p>Book your stay, then add a safari or car hire if you want them.</p></div></div>
@@ -95,6 +108,17 @@
       </form>
     </section>
   </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="Close photo">&times;</button>
+    <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Previous photo">&#8249;</button>
+    <figure>
+      <img id="lbImg" alt="" hidden>
+      <video id="lbVideo" controls playsinline preload="metadata" hidden></video>
+      <iframe id="lbFrame" title="Video player" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen hidden></iframe>
+    </figure>
+    <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Next photo">&#8250;</button>
+  </dialog>
 
   <footer class="footer" id="contact">
     <div class="wrap fgrid">

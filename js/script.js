@@ -156,24 +156,10 @@
   const msgBox = document.getElementById('c-msg');
   if (topic && msgBox && !msgBox.value) msgBox.value = 'I am interested in: ' + topic + '.';
 
-  // Gallery: category filter and viewer for photos, site videos and YouTube videos
-  const grid = document.getElementById('galleryGrid');
-  if (grid) {
-    const items = Array.from(grid.querySelectorAll('.g-item'));
-    items.forEach((it) => { if (it.dataset.type) it.classList.add('is-video'); });
-    const chips = document.querySelectorAll('[data-filter]');
-    chips.forEach((chip) => {
-      if (chip.dataset.filter === 'videos' && items.some((it) => it.dataset.type)) chip.hidden = false;
-      chip.addEventListener('click', () => {
-        const f = chip.dataset.filter;
-        chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
-        items.forEach((it) => {
-          const match = f === 'all' || (f === 'videos' ? !!it.dataset.type : it.dataset.cat === f);
-          it.hidden = !match;
-        });
-      });
-    });
-    const dlg = document.getElementById('lightbox');
+  // Photo grids: viewer for photos, site videos and YouTube videos; filters and ?filter= links on the gallery page
+  const dlg = document.getElementById('lightbox');
+  const grids = document.querySelectorAll('.g-grid');
+  if (dlg && grids.length) {
     const lbImg = document.getElementById('lbImg');
     const lbVid = document.getElementById('lbVideo');
     const lbFrame = document.getElementById('lbFrame');
@@ -199,11 +185,36 @@
         lbImg.src = it.dataset.full; lbImg.alt = thumb.alt; lbImg.hidden = false;
       }
     };
-    items.forEach((it) => it.addEventListener('click', () => {
-      list = items.filter((x) => !x.hidden);
-      show(list.indexOf(it));
-      dlg.showModal();
-    }));
+    grids.forEach((grid) => {
+      const items = Array.from(grid.querySelectorAll('.g-item'));
+      items.forEach((it) => {
+        if (it.dataset.type) it.classList.add('is-video');
+        it.addEventListener('click', () => {
+          list = items.filter((x) => !x.hidden);
+          show(list.indexOf(it));
+          dlg.showModal();
+        });
+      });
+    });
+    // Category filter (gallery page only)
+    const mainGrid = document.getElementById('galleryGrid');
+    if (mainGrid) {
+      const items = Array.from(mainGrid.querySelectorAll('.g-item'));
+      const chips = document.querySelectorAll('[data-filter]');
+      chips.forEach((chip) => {
+        if (chip.dataset.filter === 'videos' && items.some((it) => it.dataset.type)) chip.hidden = false;
+        chip.addEventListener('click', () => {
+          const f = chip.dataset.filter;
+          chips.forEach((c) => c.setAttribute('aria-pressed', String(c === chip)));
+          items.forEach((it) => {
+            it.hidden = !(f === 'all' || (f === 'videos' ? !!it.dataset.type : it.dataset.cat === f));
+          });
+        });
+      });
+      const wanted = new URLSearchParams(location.search).get('filter');
+      const wantedChip = wanted && document.querySelector('[data-filter="' + wanted + '"]');
+      if (wantedChip && !wantedChip.hidden) wantedChip.click();
+    }
     document.getElementById('lbPrev').addEventListener('click', () => show(pos - 1));
     document.getElementById('lbNext').addEventListener('click', () => show(pos + 1));
     document.getElementById('lbClose').addEventListener('click', () => dlg.close());

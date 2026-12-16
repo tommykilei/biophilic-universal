@@ -57,7 +57,7 @@
     </section>
 
     <section class="section wrap" id="photos">
-      <div class="chips" role="group" aria-label="Filter photos"><button class="chip" type="button" data-filter="all" aria-pressed="true">All</button><button class="chip" type="button" data-filter="inspiration" aria-pressed="false">Inspiration</button><button class="chip" type="button" data-filter="destinations" aria-pressed="false">Destinations</button><button class="chip" type="button" data-filter="experiences" aria-pressed="false">Experiences</button><button class="chip" type="button" data-filter="stays" aria-pressed="false">Stays</button><button class="chip" type="button" data-filter="videos" aria-pressed="false" hidden>Videos</button></div>
+      <div class="chips" role="group" aria-label="Filter photos"><button class="chip" type="button" data-filter="all" aria-pressed="true">All</button><button class="chip" type="button" data-filter="inspiration" aria-pressed="false">Inspiration</button><button class="chip" type="button" data-filter="destinations" aria-pressed="false">Destinations</button><button class="chip" type="button" data-filter="experiences" aria-pressed="false">Experiences</button><button class="chip" type="button" data-filter="stays" aria-pressed="false">Stays</button><button class="chip" type="button" data-filter="cars" aria-pressed="false">Car hire</button><button class="chip" type="button" data-filter="videos" aria-pressed="false" hidden>Videos</button></div>
       <div class="g-grid" id="galleryGrid">
         <!--
           TEMPLATES (copy a line, remove the comment marks around your copy, edit the three parts):
@@ -68,10 +68,13 @@
           YOUTUBE VIDEO (use the ID from the video link, the part after v= ):
           <button class="g-item" type="button" data-type="youtube" data-id="VIDEO_ID" data-cat="experiences"><img src="assets/images/my-video-thumb.jpg" alt="Describe the video" loading="lazy" decoding="async"></button>
         -->
-        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-1.jpeg"><img src="assets/images/gallery-1.jpeg" alt="Safari vehicle at sunrise" loading="lazy" decoding="async"></button>
-        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-2.jpg"><img src="assets/images/gallery-2.jpg" alt="Giraffes on the plains" loading="lazy" decoding="async"></button>
-        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-3.jpeg"><img src="assets/images/gallery-3.jpeg" alt="Flamingos on a lake" loading="lazy" decoding="async"></button>
-        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-4.jpg"><img src="assets/images/gallery-4.jpg" alt="Kenyan coastline" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-3.jpeg"><img src="assets/images/gallery-3.jpeg" alt="Lions resting near a safari vehicle" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="experiences" data-full="assets/images/gallery-10.jpg"><img src="assets/images/gallery-10.jpg" alt="A hot air balloon over the plains" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-13.jpg"><img src="assets/images/gallery-13.jpg" alt="A lion cub with an adult lion in golden grass" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-4.jpg"><img src="assets/images/gallery-4.jpg" alt="Zebras grazing on the plains" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-1.jpeg"><img src="assets/images/gallery-1.jpeg" alt="A giraffe beside a safari vehicle" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="experiences" data-full="assets/images/gallery-11.jpg"><img src="assets/images/gallery-11.jpg" alt="A traveller watching wildlife on safari" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/gallery-2.jpg"><img src="assets/images/gallery-2.jpg" alt="A lodge entrance in Kenya" loading="lazy" decoding="async"></button>
         <button class="g-item" type="button" data-cat="inspiration" data-full="assets/images/welcome.jpg"><img src="assets/images/welcome.jpg" alt="Elephants walking across the Kenyan savannah" loading="lazy" decoding="async"></button>
         <button class="g-item" type="button" data-cat="destinations" data-full="assets/images/maasai-mara.jpg"><img src="assets/images/maasai-mara.jpg" alt="Maasai Mara, Kenya" loading="lazy" decoding="async"></button>
         <button class="g-item" type="button" data-cat="destinations" data-full="assets/images/amboseli.jpg"><img src="assets/images/amboseli.jpg" alt="Amboseli, Kenya" loading="lazy" decoding="async"></button>
@@ -86,8 +89,19 @@
         <button class="g-item" type="button" data-cat="experiences" data-full="assets/images/culture.jpg"><img src="assets/images/culture.jpg" alt="Cultural experience in Kenya" loading="lazy" decoding="async"></button>
         <button class="g-item" type="button" data-cat="experiences" data-full="assets/images/coast.jpg"><img src="assets/images/coast.jpg" alt="The Kenyan coast" loading="lazy" decoding="async"></button>
         <button class="g-item" type="button" data-cat="experiences" data-full="assets/images/mountain.jpg"><img src="assets/images/mountain.jpg" alt="Mountain scenery in Kenya" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-6.jpg"><img src="assets/images/gallery-6.jpg" alt="A modern house with a swimming pool" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-type="video" data-cat="stays" data-full="assets/video/clip-1.mp4"><img src="assets/images/clip-1.jpg" alt="Video clip of a stay with a swimming pool" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-5.jpg"><img src="assets/images/gallery-5.jpg" alt="A bright, comfortable bedroom" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-7.jpg"><img src="assets/images/gallery-7.jpg" alt="A kitchen and dining area" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/gallery-8.jpg"><img src="assets/images/gallery-8.jpg" alt="A living and dining room" loading="lazy" decoding="async"></button>
         <button class="g-item" type="button" data-cat="stays" data-full="assets/images/airbnb.jpg"><img src="assets/images/airbnb.jpg" alt="A comfortable place to stay in Kenya" loading="lazy" decoding="async"></button>
-        
+        <button class="g-item" type="button" data-cat="stays" data-full="assets/images/airbnb-2.jpg"><img src="assets/images/airbnb-2.jpg" alt="A modern interior with a staircase" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-12.jpg"><img src="assets/images/gallery-12.jpg" alt="A safari vehicle parked at dusk" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-14.jpg"><img src="assets/images/gallery-14.jpg" alt="White vans parked under a canopy" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/car-hire-2.jpg"><img src="assets/images/car-hire-2.jpg" alt="A car driving at sunset" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-16.jpg"><img src="assets/images/gallery-16.jpg" alt="A white van at a petrol station at night" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-15.jpg"><img src="assets/images/gallery-15.jpg" alt="A safari vehicle on the open grassland" loading="lazy" decoding="async"></button>
+        <button class="g-item" type="button" data-cat="cars" data-full="assets/images/gallery-9.jpg"><img src="assets/images/gallery-9.jpg" alt="A car at a petrol station at night" loading="lazy" decoding="async"></button>
       </div>
     </section>
 
