@@ -320,3 +320,6 @@ a.more:hover{color:var(--black)}
 
 /* Mosaic: let the large tile stretch across both rows on wider screens */
 @media(min-width:700px){.g-mosaic .g-item:first-child{aspect-ratio:auto}}
+
+/* Visually hidden text (keeps a separator between stacked links for search snippets and screen readers) */
+.vh{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
